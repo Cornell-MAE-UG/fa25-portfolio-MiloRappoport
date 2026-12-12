@@ -6,6 +6,8 @@ course: "MAE 4300: Engineers and Society (Cornell University)"
 date: 2026-12-11
 ---
 
+
+
 ## Background
 
 Engineers almost never get all the information they want. In The Things We Make, Billy Hammack says they get around this with rules of thumb, trade-offs, and design freezes [1]. That works until conditions change and an assumption nobody was looking at stops being true [1], [2].
