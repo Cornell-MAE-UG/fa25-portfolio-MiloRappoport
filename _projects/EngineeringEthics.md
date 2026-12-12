@@ -4,6 +4,7 @@ title: "Engineering Ethics of the Boeing 737 MAX"
 author: "Milo Rappoport"
 course: "MAE 4300: Engineers and Society (Cornell University)"
 date: 2026-12-11
+image: /assets/images/Image.jpg
 ---
 
 
