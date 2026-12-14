@@ -6,7 +6,7 @@ course: "MAE 4272: Fluids and Heat Transfer Laboratory (Cornell University)"
 date: 2026-12-14
 ---
 
-# Small Wind Turbine Blade Design & Wind-Tunnel Testing
+
 
 ## Project Overview
 
