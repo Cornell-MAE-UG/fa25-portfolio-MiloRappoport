@@ -15,11 +15,7 @@ As part of a three-person team in MAE 4272, I designed, 3D-printed, and wind-tun
 
 We built a 40-element Blade Element Momentum (BEM) model with Prandtl tip/hub losses and an estimated low-Reynolds-number polar, then swept 140 candidate rotors across rotation rate, design tip speed ratio (λ<sub>d</sub>), and minimum tip chord. Because wide, low-λ<sub>d</sub> blades exceeded the brake's torque limit, we selected a Betz-optimum rotor at 1,600 rpm and λ<sub>d</sub> = 6 with a 10 mm minimum tip chord for reliable printing. That choice traded 8% of predicted mean power to stay safely within the brake limit, yielding a predicted mean power of 2.29 W (peak *C*<sub>P</sub> = 0.40 at 5 m/s) and a structural safety factor of 7.8 under worst-case bending loads.
 
-[/assets/images/fig1_blade_geometry.png]
-*Figure 1. Blade element force diagram and final 20-station chord and pitch distribution (λ<sub>d</sub> = 6, 10 mm minimum chord).*
 
-[/assets/images/figure2.jpg]
-*Figure 2. Assumed airfoil polar and BEM design sweep showing the selected 1,600 rpm, λ<sub>d</sub> = 6 rotor within the 28 mN·m design torque limit.*
 
 ## Testing Summary
 
