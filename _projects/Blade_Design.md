@@ -24,8 +24,6 @@ We built a 40-element Blade Element Momentum (BEM) model with Prandtl tip/hub lo
 
 We tested the printed rotor in a closed-loop wind tunnel on a Placid B5Z magnetic particle brake, stepping brake current monotonically at 3.19, 3.63, and 4.03 m/s (with a repeat run matching within 2.3%–5.6%) until the rotor stalled; we stopped before the 5 m/s design wind after hearing vibration above 2,000 rpm. The rotor satisfied every geometric, torque, and structural constraint, reaching a peak power of 225 mW (*C*<sub>P</sub> = 0.058) at 4.03 m/s and stalling near λ ≈ 7. A sensitivity analysis ruled out uniformly higher drag and pointed to early laminar separation at chord Reynolds numbers of 1×10⁴ to 3×10⁴—a finding backed up by the course reference rotor, which reached a similar *C*<sub>P</sub> = 0.065 on the same rig.
 
-[/assets/images/figure3.jpg]
-*Figure 3. Measured brake power curves and power coefficient (C<sub>P</sub>) vs. tip speed ratio compared with the BEM prediction at 4.03 m/s.*
 
 ## My Contribution
 
